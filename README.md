@@ -27,6 +27,14 @@
 
 ## Install on Mac
 
+Open **Terminal**, paste this line and press Return. It downloads the newest version, puts it into Applications and opens it. The same line also updates an older one:
+
+```
+curl -fsSL https://github.com/KiddyDevOfficial/atlas-pilot-releases/releases/download/setup/install-mac.sh | bash
+```
+
+Or by hand:
+
 1. **[Download Atlas-Pilot-Mac.dmg](https://github.com/KiddyDevOfficial/atlas-pilot-releases/releases/download/setup/Atlas-Pilot-Mac.dmg)**. One app for Apple Silicon and Intel Macs.
 2. Open it and drag **Atlas Pilot** into **Applications**.
 3. Open Atlas Pilot from Applications. Because it isn't notarized by Apple yet, macOS says it can't check the app: click **Done**. Then open **System Settings**, **Privacy & Security**, scroll down and click **Open Anyway** next to Atlas Pilot. You only do this once.
